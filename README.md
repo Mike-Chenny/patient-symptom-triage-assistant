@@ -1,6 +1,6 @@
 # Patient Symptom Triage Assistant Agent
 
-GitHub repository link: `TODO: add GitHub repo URL after publishing`
+GitHub repository link: https://github.com/Mike-Chenny/patient-symptom-triage-assistant
 
 ## Overview
 
