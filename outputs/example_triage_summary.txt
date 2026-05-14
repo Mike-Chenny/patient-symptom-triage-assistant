@@ -1,0 +1,50 @@
+Patient Symptom Triage Assistant Agent - Example Result
+
+Input
+- Main symptom: Chest discomfort and shortness of breath
+- Duration: 2 hours
+- Severity: severe
+- Age group: adult
+- Red flags selected: Chest pain; Difficulty breathing
+- Optional notes: Symptoms started suddenly.
+
+Agent Loop
+- Perception: Structured symptom text, duration, severity, age group, notes, and red flags.
+- Reasoning: Found selected red-flag warning signs.
+- Action: Generated emergency risk level, urgent next step, doctor summary, and questions.
+- Rest planning: Generated emergency-safe rest guidance that prioritises urgent help over home rest.
+- Memory: Can save the result to data/symptom_log.csv when the user clicks Save.
+
+Output
+- Risk level: Emergency
+- Suggested next step: Seek urgent medical help now. Contact local emergency services or go to the nearest emergency department, especially if the symptom is severe, sudden, or worsening.
+- Safety warning: Red-flag symptoms can be time-sensitive. This tool cannot judge the full situation, so urgent professional assessment is safer.
+
+Doctor Summary
+Doctor visit summary - not a diagnosis.
+Main symptom or concern: Chest discomfort and shortness of breath
+Duration reported: 2 hours (about 0.0833333 day(s))
+Severity selected: severe
+Age group: adult
+Red flags selected: Chest pain, Difficulty breathing
+Additional notes: Symptoms started suddenly.
+Prototype risk level: Emergency
+Suggested navigation step: Seek urgent medical help now. Contact local emergency services or go to the nearest emergency department, especially if the symptom is severe, sudden, or worsening.
+
+Questions to Ask a Doctor
+- Based on these symptoms, should I be assessed urgently today?
+- What warning signs would mean I should seek urgent or emergency care?
+- What information should I track before or after the appointment?
+- Are there tests, observations, or follow-up steps that would help clarify this?
+- Could any existing conditions, medicines, or recent events affect these symptoms?
+
+Rest and Monitoring Plan
+Rest and safety plan - not medical advice.
+1. Immediate action: Do not use home rest as a substitute for urgent care.
+2. Activity: Sit or lie in a safe position while arranging emergency help; avoid driving yourself if possible.
+3. Support: Ask someone nearby to stay with you and help communicate symptoms.
+4. Monitoring: Note symptom onset, changes, and selected red flags to tell emergency staff.
+5. Next step: Seek urgent medical help now. Contact local emergency services or go to the nearest emergency department, especially if the symptom is severe, sudden, or worsening.
+
+Disclaimer
+This prototype is not medical advice and does not provide diagnosis or treatment. It is only a symptom organisation and healthcare navigation tool. Please consult a qualified healthcare professional for personal medical advice. If symptoms feel life-threatening, contact local emergency services immediately.

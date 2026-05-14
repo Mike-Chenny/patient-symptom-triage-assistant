@@ -1,0 +1,1 @@
+memory_schema_version,interaction_id,timestamp,main_symptom,duration,duration_days_estimate,severity,age_group,optional_notes,red_flag_count,red_flags,self_harm_risk,risk_level,suggested_next_step,decision_reasoning,safety_warning,doctor_summary,questions_for_doctor,rest_plan,llm_attempted,llm_used,llm_model,llm_message
