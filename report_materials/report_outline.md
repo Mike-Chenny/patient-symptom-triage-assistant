@@ -4,7 +4,7 @@
 
 ### GitHub Repository Link
 
-Placeholder: `https://github.com/YOUR-USERNAME/patient-symptom-triage-agent`
+`https://github.com/Mike-Chenny/patient-symptom-triage-assistant`
 
 ### Project Goal
 
@@ -61,4 +61,4 @@ Explanation: This demonstrates the memory mechanism. The saved row records the i
 
 ### Demo Video Explanation
 
-Placeholder: Add a 2-minute demo video link in the README and GitHub repository. The video should show launching Streamlit, entering one low or medium risk example, entering one emergency example, and saving a result to the CSV memory log.
+Placeholder: Add a 2-minute demo video link in the README and `DEMO_VIDEO.md`. The video should show launching Streamlit, entering one low or medium risk example, entering one emergency example, and saving a result to the CSV memory log.

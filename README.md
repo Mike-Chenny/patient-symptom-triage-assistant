@@ -261,13 +261,15 @@ More examples are available in `sample_inputs.md`.
 
 ## Demo Video
 
-Placeholder: Add your 2-minute demo video link here.
+Placeholder: Add your 2-minute demo video link here and in `DEMO_VIDEO.md`.
 
 Example:
 
 ```text
 Demo video: https://youtu.be/YOUR-DEMO-LINK
 ```
+
+Suggested recording structure is available in `DEMO_VIDEO.md`.
 
 ## Screenshots
 
@@ -281,7 +283,17 @@ Place final screenshots in the `screenshots` folder. Suggested screenshots:
 
 See `report_materials/screenshot_guide.md` and `screenshots/README_screenshot_instructions.md`.
 
+Automatically captured example screenshots are included:
+- `screenshots/01_homepage_auto.png`
+- `screenshots/02_filled_form_auto.png`
+- `screenshots/03_triage_result_auto.png`
+- `screenshots/04_rest_plan_auto.png`
+- `screenshots/05_memory_auto.png`
+
 ## Report Materials
+
+Final Word report:
+- `FINAL_REPORT_2_PAGE.docx`
 
 The `report_materials` folder contains:
 - `report_outline.md`: ready-to-use 2-page report structure
@@ -315,5 +327,6 @@ The `report_materials` folder contains:
 - [x] Example output
 - [x] README reproduction instructions
 - [x] Report outline and diagram materials
+- [x] Word report generated
+- [x] Example screenshots generated
 - [ ] Demo video link added
-- [ ] Final screenshots added
